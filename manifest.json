@@ -1,0 +1,33 @@
+{
+  "required_api_version": "^2.0.0",
+  "name": "Zed Projects",
+  "description": "Open your project repositories with Zed IDE",
+  "developer_name": "antonio-jsx",
+  "icon": "images/icon.png",
+  "options": {
+    "query_debounce": 0.05
+  },
+  "preferences": [
+    {
+      "id": "project_paths",
+      "type": "text",
+      "name": "Project Paths",
+      "description": "Comma-separated paths to your project folders (e.g., ~/Projects, ~/Work)",
+      "default_value": ""
+    },
+    {
+      "id": "zed_command",
+      "type": "text",
+      "name": "Zed Command",
+      "description": "Path to the Zed binary",
+      "default_value": "~/.local/bin/zed"
+    },
+    {
+      "id": "keyword_zed",
+      "type": "keyword",
+      "name": "Keyword",
+      "description": "Keyword to trigger Zed project search",
+      "default_value": "zed"
+    }
+  ]
+}
